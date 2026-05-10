@@ -1,0 +1,143 @@
+#toonsync-container {
+    background:#111;
+    padding:20px;
+    border-radius:10px;
+    color:#fff;
+}
+
+.toon-card {
+    background:#222;
+    margin:10px 0;
+    padding:10px;
+    border-radius:8px;
+}
+
+.group-card {
+    background:#1a1a1a;
+    border:1px solid #333;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    transition:0.2s;
+}
+
+.group-card:hover {
+    transform:scale(1.02);
+    border-color:#00ffc3;
+}
+.not-eligible {
+    opacity: 0.4;
+    border-color: #ff4444;
+}
+
+.blocked {
+    color: #ff4444;
+    font-weight: bold;
+}
+.invasion {
+    color: orange;
+    font-weight: bold;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+.hot-group {
+    border: 2px solid orange;
+    box-shadow: 0 0 10px orange;
+}
+.recommendation-banner {
+    background: #1d2b1f;
+    border: 1px solid #4caf50;
+    color: #d8ffd8;
+    padding: 12px;
+    margin: 0 0 12px 0;
+    border-radius: 10px;
+}
+.active-toon-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #2d6cdf;
+    color: #fff;
+    font-size: 12px;
+    vertical-align: middle;
+}
+.dgf-panel {
+    background: #151515;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 16px 0;
+}
+
+.dgf-toolbar {
+    margin-bottom: 16px;
+}
+
+.dgf-filters {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.dgf-filter-row label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.dgf-filter-row input,
+.dgf-filter-row select,
+.dgf-filter-row textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #222;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.dgf-checks label {
+    display: inline-block;
+    margin-right: 16px;
+    font-weight: normal;
+}
+
+.active-toon-card {
+    border: 2px solid #2d6cdf;
+}
+
+.recommendation-banner {
+    background: #1d2b1f;
+    border: 1px solid #4caf50;
+    color: #d8ffd8;
+    padding: 12px;
+    margin: 0 0 12px 0;
+    border-radius: 10px;
+}
+
+.active-toon-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #2d6cdf;
+    color: #fff;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.blocked {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #4a1f1f;
+    color: #ffb3b3;
+    font-weight: bold;
+}
